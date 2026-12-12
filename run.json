@@ -1,0 +1,1 @@
+{"stage": "answer", "run_id": "answer-2", "reasoning_effort": "low", "answer_max_tokens": 2000, "max_spend_usd": 1.7, "min_balance_usd": 2.0, "answer_per_label": 50, "reports_in_pile": 10, "top_small": 5, "top_big": 15, "workers": 8}

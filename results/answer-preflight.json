@@ -1,0 +1,11 @@
+{
+ "jev": {
+  "id": "typesafe/jev-1.14",
+  "price_in_per_m": 0.041999999999999996
+ },
+ "mid_model": {
+  "id": "anthropic/claude-sonnet-5.5",
+  "price_in_per_m": 2.0,
+  "price_out_per_m": 10.0
+ }
+}
