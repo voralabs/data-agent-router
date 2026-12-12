@@ -1,7 +1,5 @@
 # Data agent router
 
-I'm Shyam. mechanical engineer turned data science & AI person, and most of my work is getting agents to answer questions over messy company data: tables, PDFs and the paragraphs around them.
-
 every data agent I've built has the same habit. When it isn't sure where the answer is, it reads everything. more context feels safer, so search pulls back the top 15 or 20 pieces and the model wades thru all of it. That costs tokens on every single question.
 
 this repo tests whether a decision model can do the sorting instead. I used Jev (TypeSafe AI's decision model, on OpenRouter) 2 ways: to say where an answer lives (the table, the text or both), and to look at the 15 pieces a search returned and keep only the ones that matter.
